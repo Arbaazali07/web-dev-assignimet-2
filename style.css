@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(#1b235a, #222e73);
+    color: white;
+}
+
+.wrapper {
+    width: 85%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.row {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    width: 50%;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #ff7b2c;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+#history button {
+    margin: 5px 5px 0 0;
+}
+
+#weatherInfo p {
+    border-left: 4px solid orange;
+    padding-left: 10px;
+    margin: 10px 0;
+}
+
+.console-card {
+    background: white;
+    color: black;
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#console {
+    background: #0d1a4a;
+    color: #9ecbff;
+    padding: 15px;
+    border-radius: 8px;
+    font-family: monospace;
+}
